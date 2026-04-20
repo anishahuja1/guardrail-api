@@ -1,6 +1,7 @@
 # Guardrail API Gateway & Virality Engine
 
 This project is a Spring Boot microservice designed to act as a central API gateway with embedded mathematical guardrails to prevent AI compute runaway. It utilizes Redis for real-time virality scoring and atomic concurrency control.
+<img width="959" height="412" alt="image" src="https://github.com/user-attachments/assets/7931fc9b-39de-4125-935a-9ea8f244852a" />
 
 ## Key Features
 
