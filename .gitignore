@@ -1,0 +1,41 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# Logs
+*.log
+
+# Build outputs
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE files - Eclipse
+.metadata
+.classpath
+.project
+.settings/
+.factorypath
+
+# IDE files - IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE files - VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-shell.log
+
+# Docker override
+docker-compose.override.yml
